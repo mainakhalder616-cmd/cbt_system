@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Admin Panel - Upload Questions</title>
+    <style>
+        body { font-family: sans-serif; padding: 50px; text-align: center; }
+        .box { border: 2px dashed #ccc; padding: 40px; display: inline-block; }
+    </style>
+</head>
+<body>
+    <h1>Admin Panel</h1>
+    <div class="box">
+        <h3>Upload Questions (Excel)</h3>
+        <p>Format: Question, OptionA, OptionB, OptionC, OptionD, CorrectAnswer</p>
+        <form method="post" enctype="multipart/form-data">
+            <input type="file" name="file" accept=".xlsx">
+            <br><br>
+            <button type="submit">Upload & Save</button>
+        </form>
+    </div>
+</body>
+</html>
