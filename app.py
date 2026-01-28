@@ -3,7 +3,7 @@ import sqlite3
 import pandas as pd
 from flask import Flask, render_template, request, redirect, url_for, jsonify, g, session
 
-app = Flask(__name__)
+app = Flask(__name__, template_folder='.')
 app.config['UPLOAD_FOLDER'] = 'uploads'
 app.secret_key = 'secure123'  # <--- REQUIRED for login sessions
 os.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)
